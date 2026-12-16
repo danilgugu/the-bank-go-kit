@@ -1,0 +1,10 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+jobs:
+  go:
+    uses: danilgugu/the-bank-ci/.github/workflows/go.yml@v1
+    with:
+      coverage-threshold: 80
+    secrets: inherit
